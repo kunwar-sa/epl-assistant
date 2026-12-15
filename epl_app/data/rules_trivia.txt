@@ -1,0 +1,16 @@
+The Premier League season typically runs from August to May, with 20 clubs
+each playing 38 matches (home and away against every other club).
+
+A win is worth 3 points, a draw 1 point, and a loss 0 points. Teams are ranked
+by total points; ties are broken first by goal difference, then by goals scored.
+
+The three lowest-placed teams at the end of the season are relegated to the
+EFL Championship, and are replaced by three promoted clubs from the
+Championship the following season.
+
+The Premier League was founded in 1992 when top-flight English clubs broke
+away from the Football League to form their own competition.
+
+The "Big Six" is a term commonly used to refer to Arsenal, Chelsea, Liverpool,
+Manchester City, Manchester United, and Tottenham Hotspur, historically the
+clubs with the largest revenues and most frequent European qualification.
